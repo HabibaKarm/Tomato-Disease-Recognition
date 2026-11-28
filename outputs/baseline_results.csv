@@ -1,0 +1,7 @@
+model,data,n_images,accuracy,macro_F1
+LogisticRegression,PlantVillage val,1400,0.926,0.921
+LogisticRegression,PlantVillage test (lab),1401,0.916,0.911
+LogisticRegression,PlantDoc field,612,0.209,0.164
+RandomForest,PlantVillage val,1400,0.935,0.932
+RandomForest,PlantVillage test (lab),1401,0.953,0.949
+RandomForest,PlantDoc field,612,0.175,0.116

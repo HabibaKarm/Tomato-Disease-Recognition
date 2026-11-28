@@ -1,0 +1,18 @@
+split,class_name,n_images
+train,Tomato Early blight leaf,79
+train,Tomato Septoria leaf spot,140
+train,Tomato leaf,55
+train,Tomato leaf bacterial spot,101
+train,Tomato leaf late blight,101
+train,Tomato leaf mosaic virus,44
+train,Tomato leaf yellow virus,70
+train,Tomato mold leaf,85
+train,Tomato two spotted spider mites leaf,2
+test,Tomato Early blight leaf,9
+test,Tomato Septoria leaf spot,11
+test,Tomato leaf,8
+test,Tomato leaf bacterial spot,9
+test,Tomato leaf late blight,10
+test,Tomato leaf mosaic virus,10
+test,Tomato leaf yellow virus,6
+test,Tomato mold leaf,6

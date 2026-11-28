@@ -1,0 +1,11 @@
+unified_class,pv_folder,pdoc_folder,status,note
+bacterial_spot,Tomato_Bacterial_spot,Tomato leaf bacterial spot,supported,
+early_blight,Tomato_Early_blight,Tomato Early blight leaf,supported,
+late_blight,Tomato_Late_blight,Tomato leaf late blight,supported,
+septoria_leaf_spot,Tomato_Septoria_leaf_spot,Tomato Septoria leaf spot,supported,
+leaf_mold,Tomato_Leaf_Mold,Tomato mold leaf,supported,matched by name only - verify visually
+healthy,Tomato_healthy,Tomato leaf,supported,matched by name only - verify visually
+mosaic_virus,Tomato__Tomato_mosaic_virus,Tomato leaf mosaic virus,unsupported,viral disease: no curative treatment; used as an out-of-scope test case
+yellow_leaf_curl_virus,Tomato__Tomato_YellowLeaf__Curl_Virus,Tomato leaf yellow virus,unsupported,viral disease: no curative treatment; used as an out-of-scope test case
+target_spot,Tomato__Target_Spot,,unsupported,absent from PlantDoc
+spider_mites,Tomato_Spider_mites_Two_spotted_spider_mite,Tomato two spotted spider mites leaf,unsupported,only 2 PlantDoc images

@@ -1,0 +1,7 @@
+,recall_lab,recall_field
+bacterial_spot,0.969,0.064
+early_blight,0.873,0.068
+healthy,0.996,0.0
+late_blight,0.909,0.577
+leaf_mold,0.972,0.033
+septoria_leaf_spot,0.977,0.181
